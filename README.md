@@ -1,6 +1,3 @@
-## `README.md`
-
-````markdown
 # Formula 1 Exploratory Data Analysis (1950–2024)
 
 This project presents an exploratory data analysis (EDA) of Formula 1 World Championship data from 1950 to 2024. The analysis focuses on participation trends, team and driver dominance, consistency versus peak performance, and the impact of reliability on success.
@@ -36,7 +33,6 @@ f1-eda/
 ├── data/
 └── README.md
 ```
-````
 
 ## How to Run
 
@@ -46,7 +42,3 @@ jupyter notebook
 ```
 
 Open `f1_eda.ipynb` and run all cells.
-
-```
-
-```
